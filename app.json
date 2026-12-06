@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "memo-app",
-    "slug": "memo-app",
+    "name": "나만의메모장",
+    "slug": "memo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,8 +10,9 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.myapp.secretmemo",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#2563EB",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "03bdb374-640a-4122-acf9-db3e8fa63770"
+      }
+    },
+    "owner": "brankwons-team"
   }
 }
